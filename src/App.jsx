@@ -225,7 +225,7 @@ export default function App() {
                                     {/* CONTENT */}
                                     <CardContent className="flex flex-col justify-center space-y-6 p-7">
                                         <div>
-                                            <p className="text-xs uppercase tracking-[0.24em] text-slate-500">
+                                            <p className="text-xs uppercase tracking-[0.24em] text-slate-600">
                                                 Academic Medical Profile
                                             </p>
 
